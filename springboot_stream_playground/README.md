@@ -1,0 +1,1 @@
+Run with: mvn clean package && java -jar target/stream-playground-1.0.0.jar

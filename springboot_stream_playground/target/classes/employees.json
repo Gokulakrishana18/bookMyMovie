@@ -1,0 +1,696 @@
+[
+  {
+    "id": 1,
+    "name": "Gokul1",
+    "department": "HR",
+    "salary": 188277,
+    "rating": 3,
+    "skillList": [
+      {
+        "skillName": "Redis",
+        "rating": 3
+      },
+      {
+        "skillName": "SQL",
+        "rating": 4
+      },
+      {
+        "skillName": "Kafka",
+        "rating": 3
+      },
+      {
+        "skillName": "RabbitMQ",
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Shanthi2",
+    "department": "DEVOPS",
+    "salary": 38011,
+    "rating": 5,
+    "skillList": [
+      {
+        "skillName": "Kafka",
+        "rating": 5
+      },
+      {
+        "skillName": "SQL",
+        "rating": 4
+      },
+      {
+        "skillName": "SpringBoot",
+        "rating": 3
+      },
+      {
+        "skillName": "React",
+        "rating": 5
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Ravi3",
+    "department": "HR",
+    "salary": 97135,
+    "rating": 2,
+    "skillList": [
+      {
+        "skillName": "NodeJS",
+        "rating": 3
+      },
+      {
+        "skillName": "Python",
+        "rating": 3
+      },
+      {
+        "skillName": "Docker",
+        "rating": 4
+      },
+      {
+        "skillName": "Java",
+        "rating": 3
+      },
+      {
+        "skillName": "RabbitMQ",
+        "rating": 5
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Sasi4",
+    "department": "DEVOPS",
+    "salary": 88903,
+    "rating": 1,
+    "skillList": [
+      {
+        "skillName": "SpringBoot",
+        "rating": 5
+      },
+      {
+        "skillName": "Hibernate",
+        "rating": 5
+      },
+      {
+        "skillName": "React",
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Kumar5",
+    "department": "DEVOPS",
+    "salary": 155734,
+    "rating": 5,
+    "skillList": [
+      {
+        "skillName": "Kafka",
+        "rating": 3
+      },
+      {
+        "skillName": "Python",
+        "rating": 5
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Priya6",
+    "department": "DEVOPS",
+    "salary": 116909,
+    "rating": 1,
+    "skillList": [
+      {
+        "skillName": "SpringBoot",
+        "rating": 3
+      },
+      {
+        "skillName": "Kubernetes",
+        "rating": 3
+      },
+      {
+        "skillName": "Jenkins",
+        "rating": 5
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Anita7",
+    "department": "IT",
+    "salary": 83548,
+    "rating": 3,
+    "skillList": [
+      {
+        "skillName": "RabbitMQ",
+        "rating": 5
+      },
+      {
+        "skillName": "SQL",
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Raj8",
+    "department": "HR",
+    "salary": 132222,
+    "rating": 2,
+    "skillList": [
+      {
+        "skillName": "SpringBoot",
+        "rating": 5
+      },
+      {
+        "skillName": "Redis",
+        "rating": 4
+      },
+      {
+        "skillName": "Docker",
+        "rating": 5
+      },
+      {
+        "skillName": "NoSQL",
+        "rating": 4
+      },
+      {
+        "skillName": "Kubernetes",
+        "rating": 5
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Vikram9",
+    "department": "IT",
+    "salary": 145096,
+    "rating": 2,
+    "skillList": [
+      {
+        "skillName": "NoSQL",
+        "rating": 4
+      },
+      {
+        "skillName": "AWS",
+        "rating": 5
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Neha10",
+    "department": "HR",
+    "salary": 172071,
+    "rating": 5,
+    "skillList": [
+      {
+        "skillName": "SQL",
+        "rating": 4
+      },
+      {
+        "skillName": "Jenkins",
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Asha11",
+    "department": "SALES",
+    "salary": 129049,
+    "rating": 1,
+    "skillList": [
+      {
+        "skillName": "Jenkins",
+        "rating": 5
+      },
+      {
+        "skillName": "Python",
+        "rating": 3
+      },
+      {
+        "skillName": "RabbitMQ",
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Arun12",
+    "department": "DEVOPS",
+    "salary": 96029,
+    "rating": 2,
+    "skillList": [
+      {
+        "skillName": "Python",
+        "rating": 3
+      },
+      {
+        "skillName": "NodeJS",
+        "rating": 4
+      },
+      {
+        "skillName": "SQL",
+        "rating": 3
+      },
+      {
+        "skillName": "Java",
+        "rating": 5
+      },
+      {
+        "skillName": "RabbitMQ",
+        "rating": 5
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Maya13",
+    "department": "HR",
+    "salary": 106300,
+    "rating": 4,
+    "skillList": [
+      {
+        "skillName": "SQL",
+        "rating": 5
+      },
+      {
+        "skillName": "SpringBoot",
+        "rating": 3
+      },
+      {
+        "skillName": "AWS",
+        "rating": 4
+      },
+      {
+        "skillName": "Hibernate",
+        "rating": 3
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Deepak14",
+    "department": "FINANCE",
+    "salary": 140709,
+    "rating": 1,
+    "skillList": [
+      {
+        "skillName": "RabbitMQ",
+        "rating": 5
+      },
+      {
+        "skillName": "NodeJS",
+        "rating": 3
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Karthik15",
+    "department": "DEVOPS",
+    "salary": 53185,
+    "rating": 3,
+    "skillList": [
+      {
+        "skillName": "NodeJS",
+        "rating": 4
+      },
+      {
+        "skillName": "Redis",
+        "rating": 5
+      },
+      {
+        "skillName": "React",
+        "rating": 5
+      },
+      {
+        "skillName": "NoSQL",
+        "rating": 3
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Suresh16",
+    "department": "FINANCE",
+    "salary": 194196,
+    "rating": 2,
+    "skillList": [
+      {
+        "skillName": "Python",
+        "rating": 5
+      },
+      {
+        "skillName": "Kafka",
+        "rating": 3
+      },
+      {
+        "skillName": "AWS",
+        "rating": 4
+      },
+      {
+        "skillName": "Docker",
+        "rating": 5
+      },
+      {
+        "skillName": "Jenkins",
+        "rating": 5
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Meena17",
+    "department": "SALES",
+    "salary": 199618,
+    "rating": 5,
+    "skillList": [
+      {
+        "skillName": "SQL",
+        "rating": 4
+      },
+      {
+        "skillName": "Kubernetes",
+        "rating": 3
+      },
+      {
+        "skillName": "SpringBoot",
+        "rating": 5
+      },
+      {
+        "skillName": "Docker",
+        "rating": 5
+      },
+      {
+        "skillName": "Hibernate",
+        "rating": 3
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Rahul18",
+    "department": "FINANCE",
+    "salary": 111286,
+    "rating": 5,
+    "skillList": [
+      {
+        "skillName": "React",
+        "rating": 4
+      },
+      {
+        "skillName": "AWS",
+        "rating": 3
+      },
+      {
+        "skillName": "Java",
+        "rating": 5
+      },
+      {
+        "skillName": "Hibernate",
+        "rating": 5
+      },
+      {
+        "skillName": "Python",
+        "rating": 3
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Nithya19",
+    "department": "HR",
+    "salary": 40654,
+    "rating": 4,
+    "skillList": [
+      {
+        "skillName": "Docker",
+        "rating": 5
+      },
+      {
+        "skillName": "SQL",
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Vijay20",
+    "department": "IT",
+    "salary": 124262,
+    "rating": 5,
+    "skillList": [
+      {
+        "skillName": "SQL",
+        "rating": 4
+      },
+      {
+        "skillName": "Hibernate",
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Sowmya21",
+    "department": "DEVOPS",
+    "salary": 58823,
+    "rating": 1,
+    "skillList": [
+      {
+        "skillName": "Jenkins",
+        "rating": 4
+      },
+      {
+        "skillName": "SQL",
+        "rating": 5
+      },
+      {
+        "skillName": "Docker",
+        "rating": 4
+      },
+      {
+        "skillName": "Hibernate",
+        "rating": 5
+      },
+      {
+        "skillName": "AWS",
+        "rating": 3
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Kiran22",
+    "department": "FINANCE",
+    "salary": 49723,
+    "rating": 3,
+    "skillList": [
+      {
+        "skillName": "RabbitMQ",
+        "rating": 3
+      },
+      {
+        "skillName": "Jenkins",
+        "rating": 4
+      },
+      {
+        "skillName": "Hibernate",
+        "rating": 5
+      },
+      {
+        "skillName": "Python",
+        "rating": 3
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Ashok23",
+    "department": "SALES",
+    "salary": 161917,
+    "rating": 5,
+    "skillList": [
+      {
+        "skillName": "Jenkins",
+        "rating": 5
+      },
+      {
+        "skillName": "Java",
+        "rating": 4
+      },
+      {
+        "skillName": "Kubernetes",
+        "rating": 5
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Pooja24",
+    "department": "SALES",
+    "salary": 118804,
+    "rating": 5,
+    "skillList": [
+      {
+        "skillName": "Jenkins",
+        "rating": 4
+      },
+      {
+        "skillName": "Java",
+        "rating": 4
+      },
+      {
+        "skillName": "Hibernate",
+        "rating": 4
+      },
+      {
+        "skillName": "Python",
+        "rating": 3
+      },
+      {
+        "skillName": "React",
+        "rating": 3
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Sam25",
+    "department": "FINANCE",
+    "salary": 169013,
+    "rating": 2,
+    "skillList": [
+      {
+        "skillName": "SQL",
+        "rating": 4
+      },
+      {
+        "skillName": "Python",
+        "rating": 4
+      },
+      {
+        "skillName": "Java",
+        "rating": 3
+      },
+      {
+        "skillName": "Jenkins",
+        "rating": 5
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Isha26",
+    "department": "HR",
+    "salary": 37774,
+    "rating": 3,
+    "skillList": [
+      {
+        "skillName": "Kubernetes",
+        "rating": 4
+      },
+      {
+        "skillName": "NodeJS",
+        "rating": 3
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Ramesh27",
+    "department": "IT",
+    "salary": 152736,
+    "rating": 5,
+    "skillList": [
+      {
+        "skillName": "Kafka",
+        "rating": 4
+      },
+      {
+        "skillName": "NoSQL",
+        "rating": 4
+      },
+      {
+        "skillName": "Docker",
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Naveen28",
+    "department": "HR",
+    "salary": 143087,
+    "rating": 2,
+    "skillList": [
+      {
+        "skillName": "Redis",
+        "rating": 4
+      },
+      {
+        "skillName": "Java",
+        "rating": 5
+      },
+      {
+        "skillName": "NodeJS",
+        "rating": 5
+      },
+      {
+        "skillName": "Kubernetes",
+        "rating": 4
+      },
+      {
+        "skillName": "React",
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Divya29",
+    "department": "DEVOPS",
+    "salary": 44571,
+    "rating": 3,
+    "skillList": [
+      {
+        "skillName": "Jenkins",
+        "rating": 3
+      },
+      {
+        "skillName": "NoSQL",
+        "rating": 5
+      },
+      {
+        "skillName": "React",
+        "rating": 4
+      },
+      {
+        "skillName": "AWS",
+        "rating": 5
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Lokesh30",
+    "department": "HR",
+    "salary": 179591,
+    "rating": 4,
+    "skillList": [
+      {
+        "skillName": "Kubernetes",
+        "rating": 5
+      },
+      {
+        "skillName": "Java",
+        "rating": 5
+      }
+    ]
+  }
+]
