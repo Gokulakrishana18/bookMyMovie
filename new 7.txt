@@ -1,0 +1,71 @@
+docker build -t eureka-service .
+docker run -d --name eureka-service --network bookmy-movie-net -p 8762:8762 eureka-service
+
+docker build -t api-gateway .
+docker run -d --name api-gateway --network bookmy-movie-net -p 9090:9090 api-gateway
+
+docker build -t theater-service .
+docker run -d --name theater-service --network bookmy-movie-net -p 8081:8081 theater-service
+
+docker build -t movie-service .
+docker run -d --name movie-service --network bookmy-movie-net -p 8080:8080 movie-service
+
+docker build -t screen-service .
+docker run -d --name screen-service --network bookmy-movie-net -p 8082:8082 screen-service
+
+docker build -t seat-service .
+docker run -d --name seat-service --network bookmy-movie-net -p 8083:8083 seat-service
+
+docker build -t booking-service .
+docker run -d --name booking-service --network bookmy-movie-net -p 8084:8084 booking-service
+
+docker build -t payment-service .
+docker run -d --name payment-service --network bookmy-movie-net -p 8090:8090 payment-service
+
+docker build -t user-service .
+docker run -d --name user-service --network bookmy-movie-net -p 9091:9091 user-service
+
+docker build -t notification-service .
+docker run -d --name notification-service --network bookmy-movie-net -p 8092:8092 notification-service
+ 
+docker run -d --name redis-seat-booking --network bookmy-movie-net -p 6379:6379 redis:7
+
+docker run -d --name zookeeper --network bookmy-movie-net -p 2181:2181 wurstmeister/zookeeper
+
+docker run -d --name kafka --network bookmy-movie-net -p 9092:9092 -e KAFKA_BROKER_ID=1 -e KAFKA_ZOOKEEPER_CONNECT=zookeeper:2181 -e KAFKA_ADVERTISED_LISTENERS=PLAINTEXT://kafka:9092 -e KAFKA_LISTENERS=PLAINTEXT://0.0.0.0:9092 -e KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR=1 wurstmeister/kafka
+
+
+
+
+docker done 
+eureka-service->8061
+Api-gateway->9090
+theater-service -> 8081
+
+done but testing pending
+movie-service ->8080
+screen-service ->8082
+seat-service ->8083
+booking-service->8084
+payment-service->8090
+user-service->9091
+
+pending
+
+notofication-service-> kafka ->8092
+
+
+SERVICE NAME :
+MOVIE_SERVICE
+SCREEN-SERVICE
+SEAT-SERVICE
+BOOKING-SERVICE
+PAYMENT-SERVICE
+USERPROFILE-SERVICE
+
+
+ 1 warning found (use docker --debug to expand):
+ - SecretsUsedInArgOrEnv: Do not use ARG or ENV instructions for sensitive data (ENV "SPRING_DATASOURCE_PASSWORD") (line 20)
+
+View build details: docker-desktop://dashboard/build/default/default/v8l2ua9wamxn65z2az3rnex0e
+
